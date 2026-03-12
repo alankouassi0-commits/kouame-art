@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Commandes – Kouame Art</title>
+
+<meta name="description" content="Passez une commande personnalisée chez Kouame Art pour une œuvre unique.">
+
+<link rel="icon" href="assets/images/favicon.png">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+<div class="logo">Kouame Art</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="about.html">À propos</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="commande.html" class="active" aria-current="page">Commandes</a></li>
+</ul>
+
+<button id="darkToggle" class="dark-btn">🌙</button>
+
+</nav>
+
+<main>
+
+<section class="commande-container">
+
+<h2>Passer une commande personnalisée</h2>
+
+<form class="commande-form"
+action="https://formspree.io/f/xpqjvdzr"
+method="POST">
+
+<label>Thème de l'œuvre</label>
+
+<select name="theme" required>
+<option value="">Sélectionnez un thème</option>
+<option>Abstrait</option>
+<option>Paysage</option>
+<option>Animaux</option>
+<option>Portrait</option>
+</select>
+
+<label>Style</label>
+
+<select name="style" required>
+<option value="">Sélectionnez le style</option>
+<option>Classique</option>
+<option>Contemporain</option>
+<option>Minimaliste</option>
+</select>
+
+<label>Taille de la toile</label>
+
+<select name="taille" required>
+<option value="">Sélectionnez une taille</option>
+<option>30 x 40 cm</option>
+<option>30 x 30 cm</option>
+<option>41 x 51 cm</option>
+<option>46 x 61 cm</option>
+<option>20 x 25 cm</option>
+<option>25 x 25 cm</option>
+</select>
+
+<label>Livraison ou retrait</label>
+
+<div>
+<label>
+<input type="radio" name="livraison" value="livraison" required>
+Livraison
+</label>
+
+<label>
+<input type="radio" name="livraison" value="retrait" required>
+Retrait
+</label>
+</div>
+
+<label>Nom</label>
+<input type="text" name="name" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Message complémentaire</label>
+<textarea name="message" rows="5"></textarea>
+
+<input type="text" name="_gotcha" style="display:none">
+
+<button type="submit">Envoyer la commande</button>
+
+</form>
+
+<p>Après validation, vous recevrez un email de confirmation et pourrez suivre votre commande.</p>
+
+</section>
+
+</main>
+
+<footer class="footer">
+<p>© 2026 Kouame Art – Tous droits réservés</p>
+</footer>
+
+<script src="assets/js/darkmode.js" defer></script>
+<script src="assets/js/script.js" defer></script>
+
+</body>
+</html>
